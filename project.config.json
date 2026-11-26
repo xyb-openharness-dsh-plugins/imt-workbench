@@ -1,0 +1,18 @@
+{
+  "packageName": "@xyb-community/imt-workbench",
+  "title": "小肌宝工作台 · 炎性肌纤维母细胞瘤",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/imt-workbench",
+  "description": "炎性肌纤维母细胞瘤（IMT · ALK/ROS1/NTRK融合）患者与照护者工作台：病理与融合基因溯源、炎症指标与肝酶血象趋势、ALK靶向治疗泳道、复发影像随访与临床研究匹配",
+  "slug": "imt",
+  "targetUsers": "炎性肌纤维母细胞瘤（IMT）患者及照护者",
+  "scenario": "ALK/ROS1/NTRK/RET融合确认、手术切缘与部位随访、克唑替尼等靶向用药安全监测、临床研究线索核对",
+  "completion": "M0-M9 全周期可安装交付并跑通数据目录、临床研究、档案新建与 MinerU 解析闭环",
+  "coreFlow": [
+    "融合基因与病理建档",
+    "炎症与肝酶血象双轨监测",
+    "ALK靶向与复发随访",
+    "临床研究匹配与就诊提问清单"
+  ],
+  "layoutMode": "business-first",
+  "businessWidth": 0.65
+}

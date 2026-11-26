@@ -1,0 +1,5 @@
+- insert:
+    - id: imt-main
+      name: "@xyb-community/imt-workbench"
+      config:
+        root: !!js dshHomePath('imt')

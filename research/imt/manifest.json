@@ -1,0 +1,72 @@
+{
+  "topic": "inflammatory myofibroblastic tumor (IMT / ALK / ROS1 / NTRK / RET)",
+  "year": "2026",
+  "snapshotDate": "2026-11-27",
+  "tool": "unified-trial-mcp @ /Users/qinxiaoqiang/Downloads/unified_search_trials/dist/src/cli/main.js",
+  "queries": [
+    {
+      "keyword": "inflammatory myofibroblastic tumor",
+      "note": "英文标准名"
+    },
+    {
+      "keyword": "inflammatory myofibroblastic tumor OR ALK fusion",
+      "note": "联合检索"
+    },
+    {
+      "keyword": "crizotinib inflammatory myofibroblastic",
+      "note": "ALK TKI 克唑替尼"
+    },
+    {
+      "keyword": "ROS1 NTRK RET myofibroblastic",
+      "note": "非ALK激酶融合"
+    },
+    {
+      "keyword": "炎性肌纤维母细胞瘤",
+      "note": "中文标准名"
+    }
+  ],
+  "perSourceLimit": 25,
+  "recordCount": 44,
+  "relevantCount": 12,
+  "dbCount": 44,
+  "sourceStatusRows": 35,
+  "channels": [
+    {
+      "sourceId": "chinadrugtrials",
+      "state": "NEEDS_SETUP"
+    },
+    {
+      "sourceId": "xyb_chinadrugtrials_archive",
+      "state": "NEEDS_SETUP"
+    },
+    {
+      "sourceId": "chictr_online",
+      "state": "FAILED"
+    },
+    {
+      "sourceId": "chictr_pancreatic_archive",
+      "state": "NEEDS_SETUP"
+    },
+    {
+      "sourceId": "ctv",
+      "state": "SUCCESS"
+    },
+    {
+      "sourceId": "ictrp",
+      "state": "NEEDS_SETUP"
+    }
+  ],
+  "honesty": {
+    "offlineCorpora": "仅记录真实 MCP 在线通道终态，FAILED/TIMEOUT 不计入已查过",
+    "statusWording": "登记 ≠ 有效 ≠ 安全 ≠ 可入组；状态一律\"登记状态，未核实\"",
+    "mergeRule": "仅同一登记号（NCT/ChiCTR/CDE 等）合并，其余并排保留来源"
+  },
+  "files": {
+    "trials-2026.jsonl": {
+      "sha256": "dd1830087dd782c22c2f3f3e798196eca698999f44eb86f9a724ee3bffa54c75"
+    },
+    "imt_trials_2026.sqlite": {
+      "sha256": "ddbabb89e0e569d2321f96ff86c46482271383622a2512a7f82093753f48f4f2"
+    }
+  }
+}
